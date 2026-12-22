@@ -1,5 +1,6 @@
 {
   "sample": true,
+  "demoOverview": true,
   "journal": [
     {
       "id": "demo-0",
@@ -11,7 +12,7 @@
       "tp": 69329.9,
       "rr": 1.5,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -27,7 +28,7 @@
       "tp": 16.3681,
       "rr": 2.4,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -43,7 +44,7 @@
       "tp": 663.581,
       "rr": 2.4,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -58,8 +59,8 @@
       "sl": 635.42,
       "tp": 669.956,
       "rr": 1.5,
-      "diem": 73,
-      "loai": "breakout",
+      "diem": 66,
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -75,7 +76,7 @@
       "tp": 2264.33,
       "rr": 2.4,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -91,7 +92,7 @@
       "tp": 77087.6,
       "rr": 1.5,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -102,12 +103,12 @@
       "coin": "BTCUSDT",
       "side": "short",
       "tsVao": 1788426923000,
-      "giaVao": 73122.0,
-      "sl": 74553.0,
+      "giaVao": 73122,
+      "sl": 74553,
       "tp": 70975.6,
       "rr": 1.5,
       "diem": 81,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -123,7 +124,7 @@
       "tp": 640.631,
       "rr": 2,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -139,7 +140,7 @@
       "tp": 2413.52,
       "rr": 1.25,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -155,7 +156,7 @@
       "tp": 98.627,
       "rr": 2.4,
       "diem": 75,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -171,7 +172,7 @@
       "tp": 96.567,
       "rr": 1.25,
       "diem": 86,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -182,12 +183,12 @@
       "coin": "BTCUSDT",
       "side": "long",
       "tsVao": 1788592038000,
-      "giaVao": 73313.0,
-      "sl": 71645.0,
-      "tp": 76649.0,
+      "giaVao": 73313,
+      "sl": 71645,
+      "tp": 76649,
       "rr": 2,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -203,7 +204,7 @@
       "tp": 611.835,
       "rr": 2.4,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -219,7 +220,7 @@
       "tp": 2595.31,
       "rr": 2,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -235,7 +236,7 @@
       "tp": 75696.4,
       "rr": 1.5,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -247,11 +248,11 @@
       "side": "short",
       "tsVao": 1788712429000,
       "giaVao": 75167.2,
-      "sl": 76964.0,
+      "sl": 76964,
       "tp": 71573.8,
       "rr": 2,
-      "diem": 70,
-      "loai": "breakout",
+      "diem": 63,
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -267,7 +268,7 @@
       "tp": 77814.4,
       "rr": 1.25,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -283,7 +284,7 @@
       "tp": 1.33601,
       "rr": 1.5,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -299,7 +300,7 @@
       "tp": 2362.03,
       "rr": 1.8,
       "diem": 98,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -315,7 +316,7 @@
       "tp": 73311.7,
       "rr": 1.5,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -331,7 +332,7 @@
       "tp": 98.6162,
       "rr": 1.5,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -347,7 +348,7 @@
       "tp": 2561.34,
       "rr": 2,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -363,7 +364,7 @@
       "tp": 72610.4,
       "rr": 2,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -379,7 +380,7 @@
       "tp": 104.664,
       "rr": 1.5,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -395,7 +396,7 @@
       "tp": 2.20074,
       "rr": 1.5,
       "diem": 81,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -411,7 +412,7 @@
       "tp": 2635.61,
       "rr": 2,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -427,7 +428,7 @@
       "tp": 96.1954,
       "rr": 2.4,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -443,7 +444,7 @@
       "tp": 75892.9,
       "rr": 1.25,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -459,7 +460,7 @@
       "tp": 11.2013,
       "rr": 1.5,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -475,7 +476,7 @@
       "tp": 105.747,
       "rr": 1.25,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -491,7 +492,7 @@
       "tp": 101.311,
       "rr": 2,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -507,7 +508,7 @@
       "tp": 11.8276,
       "rr": 1.5,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -523,7 +524,7 @@
       "tp": 1.39546,
       "rr": 1.8,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -539,7 +540,7 @@
       "tp": 106.091,
       "rr": 1.8,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -555,7 +556,7 @@
       "tp": 106.762,
       "rr": 2,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -571,7 +572,7 @@
       "tp": 100.75,
       "rr": 1.5,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -587,7 +588,7 @@
       "tp": 78085.4,
       "rr": 2.4,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -603,7 +604,7 @@
       "tp": 1.55495,
       "rr": 1.5,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -619,7 +620,7 @@
       "tp": 12.0573,
       "rr": 2,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -635,7 +636,7 @@
       "tp": 1.62071,
       "rr": 1.8,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -651,7 +652,7 @@
       "tp": 1.43331,
       "rr": 2.4,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -667,7 +668,7 @@
       "tp": 81060.8,
       "rr": 2.4,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -683,7 +684,7 @@
       "tp": 96.9654,
       "rr": 2.4,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -699,7 +700,7 @@
       "tp": 689.656,
       "rr": 1.8,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -715,7 +716,7 @@
       "tp": 1.63122,
       "rr": 2.4,
       "diem": 86,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -727,11 +728,11 @@
       "side": "long",
       "tsVao": 1789687238000,
       "giaVao": 76796.1,
-      "sl": 75177.0,
+      "sl": 75177,
       "tp": 80681.9,
       "rr": 2.4,
       "diem": 81,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -747,7 +748,7 @@
       "tp": 106.984,
       "rr": 1.8,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -763,7 +764,7 @@
       "tp": 0.114156,
       "rr": 1.5,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -779,7 +780,7 @@
       "tp": 80417.2,
       "rr": 1.25,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -795,7 +796,7 @@
       "tp": 2669.65,
       "rr": 2.4,
       "diem": 85,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -811,7 +812,7 @@
       "tp": 2529.57,
       "rr": 1.25,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -826,8 +827,8 @@
       "sl": 2638.04,
       "tp": 2540.37,
       "rr": 1.8,
-      "diem": 74,
-      "loai": "breakout",
+      "diem": 67,
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -843,7 +844,7 @@
       "tp": 690.475,
       "rr": 2.4,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -859,7 +860,7 @@
       "tp": 2498.62,
       "rr": 2.4,
       "diem": 70,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -875,7 +876,7 @@
       "tp": 12.4426,
       "rr": 1.5,
       "diem": 81,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -891,7 +892,7 @@
       "tp": 1.59457,
       "rr": 2,
       "diem": 70,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -907,7 +908,7 @@
       "tp": 669.393,
       "rr": 1.25,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -923,7 +924,7 @@
       "tp": 2445.67,
       "rr": 2,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -939,7 +940,7 @@
       "tp": 655.346,
       "rr": 2,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -955,7 +956,7 @@
       "tp": 718.579,
       "rr": 1.5,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -970,8 +971,8 @@
       "sl": 79557.8,
       "tp": 76633.9,
       "rr": 1.5,
-      "diem": 70,
-      "loai": "breakout",
+      "diem": 63,
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -987,7 +988,7 @@
       "tp": 2644.04,
       "rr": 1.25,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1003,7 +1004,7 @@
       "tp": 106.703,
       "rr": 2.4,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -1019,7 +1020,7 @@
       "tp": 12.1493,
       "rr": 1.5,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -1035,7 +1036,7 @@
       "tp": 79901.2,
       "rr": 1.25,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -1051,7 +1052,7 @@
       "tp": 1.43876,
       "rr": 2.4,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1067,7 +1068,7 @@
       "tp": 2516.74,
       "rr": 1.8,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1083,7 +1084,7 @@
       "tp": 109.045,
       "rr": 1.8,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1099,7 +1100,7 @@
       "tp": 710.663,
       "rr": 2,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1115,7 +1116,7 @@
       "tp": 720.963,
       "rr": 1.8,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1131,7 +1132,7 @@
       "tp": 109.478,
       "rr": 2.4,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -1147,7 +1148,7 @@
       "tp": 99.3473,
       "rr": 2,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1163,7 +1164,7 @@
       "tp": 108.607,
       "rr": 2.4,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -1179,7 +1180,7 @@
       "tp": 12.1961,
       "rr": 1.5,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1195,7 +1196,7 @@
       "tp": 2720.11,
       "rr": 1.8,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1211,7 +1212,7 @@
       "tp": 1.61225,
       "rr": 1.5,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -1227,7 +1228,7 @@
       "tp": 110.212,
       "rr": 2.4,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1243,7 +1244,7 @@
       "tp": 1.51318,
       "rr": 1.5,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1259,7 +1260,7 @@
       "tp": 1.51104,
       "rr": 2,
       "diem": 75,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1275,7 +1276,7 @@
       "tp": 1.39025,
       "rr": 1.5,
       "diem": 85,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1291,7 +1292,7 @@
       "tp": 0.11701,
       "rr": 1.8,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1306,8 +1307,8 @@
       "sl": 77705.9,
       "tp": 74594.3,
       "rr": 1.8,
-      "diem": 74,
-      "loai": "breakout",
+      "diem": 67,
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1323,7 +1324,7 @@
       "tp": 715.107,
       "rr": 1.5,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1339,7 +1340,7 @@
       "tp": 108.161,
       "rr": 2,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1354,8 +1355,8 @@
       "sl": 2.24379,
       "tp": 2.1281,
       "rr": 1.8,
-      "diem": 73,
-      "loai": "breakout",
+      "diem": 66,
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1371,7 +1372,7 @@
       "tp": 99.6403,
       "rr": 1.8,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1387,7 +1388,7 @@
       "tp": 74174.7,
       "rr": 1.5,
       "diem": 85,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1403,7 +1404,7 @@
       "tp": 2576.15,
       "rr": 1.5,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1419,7 +1420,7 @@
       "tp": 709.88,
       "rr": 2,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1435,7 +1436,7 @@
       "tp": 2645.67,
       "rr": 1.25,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -1450,8 +1451,8 @@
       "sl": 692.912,
       "tp": 668.234,
       "rr": 1.25,
-      "diem": 72,
-      "loai": "breakout",
+      "diem": 65,
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1467,7 +1468,7 @@
       "tp": 694.056,
       "rr": 1.5,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -1479,11 +1480,11 @@
       "side": "long",
       "tsVao": 1791212148000,
       "giaVao": 75623.1,
-      "sl": 73698.0,
+      "sl": 73698,
       "tp": 79088.2,
       "rr": 1.8,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1499,7 +1500,7 @@
       "tp": 72915.4,
       "rr": 1.8,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1515,7 +1516,7 @@
       "tp": 2383.64,
       "rr": 2.4,
       "diem": 85,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1531,7 +1532,7 @@
       "tp": 2606.46,
       "rr": 1.5,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1547,7 +1548,7 @@
       "tp": 0.112559,
       "rr": 1.5,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -1563,7 +1564,7 @@
       "tp": 2652.76,
       "rr": 1.25,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1576,10 +1577,10 @@
       "tsVao": 1791422620000,
       "giaVao": 76320.6,
       "sl": 75271.3,
-      "tp": 78419.0,
+      "tp": 78419,
       "rr": 2,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1595,7 +1596,7 @@
       "tp": 688.479,
       "rr": 1.5,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -1611,7 +1612,7 @@
       "tp": 80023.1,
       "rr": 2,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1627,7 +1628,7 @@
       "tp": 108.646,
       "rr": 2.4,
       "diem": 96,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1643,7 +1644,7 @@
       "tp": 1.61144,
       "rr": 2.4,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1659,7 +1660,7 @@
       "tp": 100.274,
       "rr": 1.8,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1675,7 +1676,7 @@
       "tp": 0.117546,
       "rr": 2.4,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -1691,7 +1692,7 @@
       "tp": 11.8454,
       "rr": 1.8,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1707,7 +1708,7 @@
       "tp": 2403.12,
       "rr": 1.5,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1723,7 +1724,7 @@
       "tp": 1.48974,
       "rr": 1.5,
       "diem": 70,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -1739,7 +1740,7 @@
       "tp": 72933.7,
       "rr": 2,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1755,7 +1756,7 @@
       "tp": 17.7676,
       "rr": 2.4,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -1771,7 +1772,7 @@
       "tp": 1.55673,
       "rr": 1.8,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1783,11 +1784,11 @@
       "side": "long",
       "tsVao": 1791825924000,
       "giaVao": 75609.2,
-      "sl": 74009.0,
+      "sl": 74009,
       "tp": 79449.7,
       "rr": 2.4,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1803,7 +1804,7 @@
       "tp": 76591.5,
       "rr": 1.8,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1819,7 +1820,7 @@
       "tp": 2412.83,
       "rr": 2,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1834,8 +1835,8 @@
       "sl": 98.9241,
       "tp": 104.538,
       "rr": 2.4,
-      "diem": 74,
-      "loai": "breakout",
+      "diem": 67,
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -1851,7 +1852,7 @@
       "tp": 0.112578,
       "rr": 2.4,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1867,7 +1868,7 @@
       "tp": 16.7873,
       "rr": 2.4,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1883,7 +1884,7 @@
       "tp": 11.2217,
       "rr": 1.25,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1899,7 +1900,7 @@
       "tp": 624.721,
       "rr": 2,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1915,7 +1916,7 @@
       "tp": 73234.9,
       "rr": 1.8,
       "diem": 96,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1931,7 +1932,7 @@
       "tp": 17.5446,
       "rr": 1.8,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1947,7 +1948,7 @@
       "tp": 103.249,
       "rr": 1.8,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -1963,7 +1964,7 @@
       "tp": 0.105933,
       "rr": 2,
       "diem": 85,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -1974,12 +1975,12 @@
       "coin": "BTCUSDT",
       "side": "long",
       "tsVao": 1792228030000,
-      "giaVao": 74632.0,
+      "giaVao": 74632,
       "sl": 73465.8,
       "tp": 76731.3,
       "rr": 1.8,
       "diem": 85,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -1995,7 +1996,7 @@
       "tp": 98.6199,
       "rr": 1.25,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2011,7 +2012,7 @@
       "tp": 74495.7,
       "rr": 2.4,
       "diem": 75,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2027,7 +2028,7 @@
       "tp": 71214.2,
       "rr": 1.8,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -2043,7 +2044,7 @@
       "tp": 2.14377,
       "rr": 1.25,
       "diem": 98,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2059,7 +2060,7 @@
       "tp": 0.103407,
       "rr": 1.8,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -2075,7 +2076,7 @@
       "tp": 2433.12,
       "rr": 2,
       "diem": 75,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2091,7 +2092,7 @@
       "tp": 2492.54,
       "rr": 1.5,
       "diem": 70,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2107,7 +2108,7 @@
       "tp": 92.6396,
       "rr": 2.4,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2122,8 +2123,8 @@
       "sl": 1.44942,
       "tp": 1.39915,
       "rr": 2.4,
-      "diem": 71,
-      "loai": "breakout",
+      "diem": 64,
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2139,7 +2140,7 @@
       "tp": 73694.3,
       "rr": 1.8,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2155,7 +2156,7 @@
       "tp": 0.102482,
       "rr": 1.25,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2170,8 +2171,8 @@
       "sl": 1.42197,
       "tp": 1.50813,
       "rr": 1.8,
-      "diem": 72,
-      "loai": "breakout",
+      "diem": 65,
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -2187,7 +2188,7 @@
       "tp": 97.3557,
       "rr": 1.5,
       "diem": 98,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2203,7 +2204,7 @@
       "tp": 67293.5,
       "rr": 1.8,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -2218,8 +2219,8 @@
       "sl": 0.107511,
       "tp": 0.102385,
       "rr": 2.4,
-      "diem": 73,
-      "loai": "breakout",
+      "diem": 66,
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2235,7 +2236,7 @@
       "tp": 2414.6,
       "rr": 1.25,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2251,7 +2252,7 @@
       "tp": 2477.79,
       "rr": 2,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -2267,7 +2268,7 @@
       "tp": 1.4642,
       "rr": 1.25,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2283,7 +2284,7 @@
       "tp": 1.25684,
       "rr": 2.4,
       "diem": 96,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2299,7 +2300,7 @@
       "tp": 70654.6,
       "rr": 2,
       "diem": 96,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -2315,7 +2316,7 @@
       "tp": 637.58,
       "rr": 1.8,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2331,7 +2332,7 @@
       "tp": 645.099,
       "rr": 1.25,
       "diem": 70,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2347,7 +2348,7 @@
       "tp": 2180.5,
       "rr": 2.4,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2363,7 +2364,7 @@
       "tp": 0.100051,
       "rr": 1.25,
       "diem": 75,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2379,7 +2380,7 @@
       "tp": 0.0995763,
       "rr": 2.4,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2395,7 +2396,7 @@
       "tp": 2436.84,
       "rr": 1.5,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2411,7 +2412,7 @@
       "tp": 1.47261,
       "rr": 2.4,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2427,7 +2428,7 @@
       "tp": 2302.12,
       "rr": 1.25,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2443,7 +2444,7 @@
       "tp": 95.5692,
       "rr": 1.25,
       "diem": 97,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2459,7 +2460,7 @@
       "tp": 2273.39,
       "rr": 1.8,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2475,7 +2476,7 @@
       "tp": 95.9757,
       "rr": 1.25,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2491,7 +2492,7 @@
       "tp": 1.42037,
       "rr": 1.8,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2507,7 +2508,7 @@
       "tp": 0.0976547,
       "rr": 1.8,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2518,12 +2519,12 @@
       "coin": "BTCUSDT",
       "side": "short",
       "tsVao": 1793335530000,
-      "giaVao": 68133.0,
+      "giaVao": 68133,
       "sl": 68819.6,
       "tp": 66485.3,
       "rr": 2.4,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2539,7 +2540,7 @@
       "tp": 96.6162,
       "rr": 2,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -2555,7 +2556,7 @@
       "tp": 10.3474,
       "rr": 1.25,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2571,7 +2572,7 @@
       "tp": 1.42895,
       "rr": 1.5,
       "diem": 96,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2587,7 +2588,7 @@
       "tp": 66413.5,
       "rr": 1.25,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2603,7 +2604,7 @@
       "tp": 66090.4,
       "rr": 2.4,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2619,7 +2620,7 @@
       "tp": 94.6284,
       "rr": 1.5,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2635,7 +2636,7 @@
       "tp": 1.33624,
       "rr": 1.5,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2651,7 +2652,7 @@
       "tp": 2262.02,
       "rr": 1.5,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2667,7 +2668,7 @@
       "tp": 2199.99,
       "rr": 1.25,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -2683,7 +2684,7 @@
       "tp": 2276.48,
       "rr": 1.5,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2699,7 +2700,7 @@
       "tp": 0.10374,
       "rr": 2.4,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2715,7 +2716,7 @@
       "tp": 97.8962,
       "rr": 2.4,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2731,7 +2732,7 @@
       "tp": 2414.11,
       "rr": 2.4,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2747,7 +2748,7 @@
       "tp": 2350.92,
       "rr": 1.25,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2763,7 +2764,7 @@
       "tp": 1.18057,
       "rr": 1.25,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2779,7 +2780,7 @@
       "tp": 611.809,
       "rr": 2.4,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2795,7 +2796,7 @@
       "tp": 2214.01,
       "rr": 2,
       "diem": 95,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -2811,7 +2812,7 @@
       "tp": 65400.8,
       "rr": 1.25,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2827,7 +2828,7 @@
       "tp": 614.608,
       "rr": 2.4,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2843,7 +2844,7 @@
       "tp": 2335.85,
       "rr": 1.5,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2859,7 +2860,7 @@
       "tp": 2442.84,
       "rr": 2.4,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -2875,7 +2876,7 @@
       "tp": 610.134,
       "rr": 1.25,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2891,7 +2892,7 @@
       "tp": 10.371,
       "rr": 1.5,
       "diem": 78,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2907,7 +2908,7 @@
       "tp": 10.3027,
       "rr": 1.5,
       "diem": 87,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -2923,7 +2924,7 @@
       "tp": 67167.7,
       "rr": 1.8,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -2939,7 +2940,7 @@
       "tp": 570.1,
       "rr": 2,
       "diem": 81,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -2955,7 +2956,7 @@
       "tp": 70359.7,
       "rr": 1.8,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2971,7 +2972,7 @@
       "tp": 1.25529,
       "rr": 1.8,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -2987,7 +2988,7 @@
       "tp": 97.884,
       "rr": 2.4,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3003,7 +3004,7 @@
       "tp": 0.0977408,
       "rr": 1.25,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3019,7 +3020,7 @@
       "tp": 2.01638,
       "rr": 1.5,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -3035,7 +3036,7 @@
       "tp": 70841.8,
       "rr": 2,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3051,7 +3052,7 @@
       "tp": 2290.49,
       "rr": 1.5,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3067,7 +3068,7 @@
       "tp": 1.17686,
       "rr": 2,
       "diem": 88,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3083,7 +3084,7 @@
       "tp": 1.37876,
       "rr": 1.8,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3099,7 +3100,7 @@
       "tp": 1.86625,
       "rr": 2.4,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3115,7 +3116,7 @@
       "tp": 2087.75,
       "rr": 2.4,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3131,7 +3132,7 @@
       "tp": 65512.4,
       "rr": 1.5,
       "diem": 86,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -3147,7 +3148,7 @@
       "tp": 0.0995757,
       "rr": 1.25,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3163,7 +3164,7 @@
       "tp": 16.2022,
       "rr": 2,
       "diem": 74,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3179,7 +3180,7 @@
       "tp": 66284.5,
       "rr": 1.5,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3195,7 +3196,7 @@
       "tp": 86.3039,
       "rr": 2,
       "diem": 70,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3211,7 +3212,7 @@
       "tp": 1.39022,
       "rr": 1.5,
       "diem": 75,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3227,7 +3228,7 @@
       "tp": 2343.49,
       "rr": 2.4,
       "diem": 89,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3243,7 +3244,7 @@
       "tp": 65904.6,
       "rr": 2,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3259,7 +3260,7 @@
       "tp": 603.486,
       "rr": 1.25,
       "diem": 77,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3271,11 +3272,11 @@
       "side": "short",
       "tsVao": 1794842367000,
       "giaVao": 67020.6,
-      "sl": 68564.0,
+      "sl": 68564,
       "tp": 64242.3,
       "rr": 1.8,
-      "diem": 70,
-      "loai": "breakout",
+      "diem": 63,
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3291,7 +3292,7 @@
       "tp": 9.73779,
       "rr": 2.4,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -3307,7 +3308,7 @@
       "tp": 1.88316,
       "rr": 1.8,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3323,7 +3324,7 @@
       "tp": 64310.1,
       "rr": 2,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3339,7 +3340,7 @@
       "tp": 89.9581,
       "rr": 1.25,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3355,7 +3356,7 @@
       "tp": 1.15085,
       "rr": 1.5,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3370,8 +3371,8 @@
       "sl": 0.0983232,
       "tp": 0.104976,
       "rr": 2,
-      "diem": 74,
-      "loai": "breakout",
+      "diem": 67,
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3387,7 +3388,7 @@
       "tp": 0.0973485,
       "rr": 1.25,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3403,7 +3404,7 @@
       "tp": 582.644,
       "rr": 2,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3419,7 +3420,7 @@
       "tp": 91.2149,
       "rr": 1.25,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -3435,7 +3436,7 @@
       "tp": 2185.82,
       "rr": 2,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3451,7 +3452,7 @@
       "tp": 1.34753,
       "rr": 1.25,
       "diem": 80,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -3466,8 +3467,8 @@
       "sl": 15.8157,
       "tp": 16.6969,
       "rr": 1.8,
-      "diem": 71,
-      "loai": "breakout",
+      "diem": 64,
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3483,7 +3484,7 @@
       "tp": 0.10677,
       "rr": 2.4,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -3499,7 +3500,7 @@
       "tp": 0.103581,
       "rr": 1.5,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -3515,7 +3516,7 @@
       "tp": 582.082,
       "rr": 1.8,
       "diem": 98,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.8,
         "trangThai": "tp"
@@ -3531,7 +3532,7 @@
       "tp": 601.752,
       "rr": 2.4,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -3547,7 +3548,7 @@
       "tp": 586.812,
       "rr": 1.5,
       "diem": 84,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.5,
         "trangThai": "tp"
@@ -3563,7 +3564,7 @@
       "tp": 618.694,
       "rr": 2,
       "diem": 76,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3579,7 +3580,7 @@
       "tp": 10.8778,
       "rr": 2,
       "diem": 83,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3595,7 +3596,7 @@
       "tp": 2417.62,
       "rr": 2.4,
       "diem": 93,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -3611,7 +3612,7 @@
       "tp": 585.389,
       "rr": 2,
       "diem": 90,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3627,7 +3628,7 @@
       "tp": 10.225,
       "rr": 1.25,
       "diem": 86,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -3643,7 +3644,7 @@
       "tp": 10.063,
       "rr": 1.5,
       "diem": 96,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3659,7 +3660,7 @@
       "tp": 2329.16,
       "rr": 1.5,
       "diem": 81,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3675,7 +3676,7 @@
       "tp": 2182.11,
       "rr": 2,
       "diem": 82,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 2,
         "trangThai": "tp"
@@ -3691,7 +3692,7 @@
       "tp": 1.28604,
       "rr": 1.25,
       "diem": 92,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3707,7 +3708,7 @@
       "tp": 17.1755,
       "rr": 1.8,
       "diem": 79,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3723,7 +3724,7 @@
       "tp": 70207.9,
       "rr": 1.25,
       "diem": 73,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": -1,
         "trangThai": "sl"
@@ -3739,7 +3740,7 @@
       "tp": 620.176,
       "rr": 1.25,
       "diem": 71,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": 1.25,
         "trangThai": "tp"
@@ -3754,8 +3755,8 @@
       "sl": 2314.32,
       "tp": 2200.34,
       "rr": 2.4,
-      "diem": 71,
-      "loai": "breakout",
+      "diem": 64,
+      "loai": "that",
       "ketQua": {
         "r": 2.4,
         "trangThai": "tp"
@@ -3771,7 +3772,7 @@
       "tp": 71331.4,
       "rr": 2,
       "diem": 86,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": null,
         "trangThai": "open"
@@ -3787,7 +3788,7 @@
       "tp": 73803.7,
       "rr": 2.4,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "giay",
       "ketQua": {
         "r": null,
         "trangThai": "open"
@@ -3803,7 +3804,7 @@
       "tp": 0.0983075,
       "rr": 1.5,
       "diem": 94,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": null,
         "trangThai": "open"
@@ -3819,7 +3820,7 @@
       "tp": 590.061,
       "rr": 2,
       "diem": 91,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": null,
         "trangThai": "open"
@@ -3832,10 +3833,10 @@
       "tsVao": 1795984102000,
       "giaVao": 69152.9,
       "sl": 68284.8,
-      "tp": 70889.0,
+      "tp": 70889,
       "rr": 2,
       "diem": 72,
-      "loai": "breakout",
+      "loai": "that",
       "ketQua": {
         "r": null,
         "trangThai": "open"

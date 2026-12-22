@@ -1,1 +1,25 @@
-{"name":"trade-2026-performance-report","private":true,"scripts":{"dev":"next dev","build":"next build","typecheck":"node --check config.js"},"type":"module","dependencies":{"next":"15.5.12","react":"19.2.4","react-dom":"19.2.4","lucide-react":"0.545.0","chart.js":"4.5.1"}}
+{
+  "name": "trade-2026-performance-report",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "test": "node --test",
+    "check:preview": "node scripts/check-preview.mjs",
+    "build": "next build",
+    "typecheck": "node --check config.js && node --check app/journal.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.106.2",
+    "chart.js": "4.5.1",
+    "lucide-react": "0.545.0",
+    "next": "15.5.12",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}
