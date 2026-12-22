@@ -1,0 +1,3845 @@
+{
+  "sample": true,
+  "journal": [
+    {
+      "id": "demo-0",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1788249671000,
+      "giaVao": 72252.3,
+      "sl": 74200.6,
+      "tp": 69329.9,
+      "rr": 1.5,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-1",
+      "coin": "AVAXUSDT",
+      "side": "short",
+      "tsVao": 1788279215000,
+      "giaVao": 17.1584,
+      "sl": 17.4877,
+      "tp": 16.3681,
+      "rr": 2.4,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-2",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1788304563000,
+      "giaVao": 646.094,
+      "sl": 638.809,
+      "tp": 663.581,
+      "rr": 2.4,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-3",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1788344132000,
+      "giaVao": 649.235,
+      "sl": 635.42,
+      "tp": 669.956,
+      "rr": 1.5,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-4",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1788376021000,
+      "giaVao": 2376.97,
+      "sl": 2423.9,
+      "tp": 2264.33,
+      "rr": 2.4,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-5",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1788389802000,
+      "giaVao": 74071.8,
+      "sl": 72061.4,
+      "tp": 77087.6,
+      "rr": 1.5,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-6",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1788426923000,
+      "giaVao": 73122.0,
+      "sl": 74553.0,
+      "tp": 70975.6,
+      "rr": 1.5,
+      "diem": 81,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-7",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1788453066000,
+      "giaVao": 656.1,
+      "sl": 663.835,
+      "tp": 640.631,
+      "rr": 2,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-8",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1788501999000,
+      "giaVao": 2490.33,
+      "sl": 2551.79,
+      "tp": 2413.52,
+      "rr": 1.25,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-9",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1788524571000,
+      "giaVao": 101.413,
+      "sl": 102.575,
+      "tp": 98.627,
+      "rr": 2.4,
+      "diem": 75,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-10",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1788567470000,
+      "giaVao": 99.2357,
+      "sl": 101.371,
+      "tp": 96.567,
+      "rr": 1.25,
+      "diem": 86,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-11",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1788592038000,
+      "giaVao": 73313.0,
+      "sl": 71645.0,
+      "tp": 76649.0,
+      "rr": 2,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-12",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1788622813000,
+      "giaVao": 646.379,
+      "sl": 660.773,
+      "tp": 611.835,
+      "rr": 2.4,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-13",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1788660739000,
+      "giaVao": 2502.94,
+      "sl": 2456.76,
+      "tp": 2595.31,
+      "rr": 2,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-14",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1788697395000,
+      "giaVao": 73980.9,
+      "sl": 72837.3,
+      "tp": 75696.4,
+      "rr": 1.5,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-15",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1788712429000,
+      "giaVao": 75167.2,
+      "sl": 76964.0,
+      "tp": 71573.8,
+      "rr": 2,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-16",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1788748054000,
+      "giaVao": 76065.9,
+      "sl": 74667.2,
+      "tp": 77814.4,
+      "rr": 1.25,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-17",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1788780418000,
+      "giaVao": 1.31745,
+      "sl": 1.30508,
+      "tp": 1.33601,
+      "rr": 1.5,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-18",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1788832880000,
+      "giaVao": 2462.25,
+      "sl": 2517.93,
+      "tp": 2362.03,
+      "rr": 1.8,
+      "diem": 98,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-19",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1788841188000,
+      "giaVao": 76209.6,
+      "sl": 78141.4,
+      "tp": 73311.7,
+      "rr": 1.5,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-20",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1788880566000,
+      "giaVao": 102.247,
+      "sl": 104.667,
+      "tp": 98.6162,
+      "rr": 1.5,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-21",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1788911631000,
+      "giaVao": 2507.84,
+      "sl": 2481.09,
+      "tp": 2561.34,
+      "rr": 2,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-22",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1788958896000,
+      "giaVao": 75733.6,
+      "sl": 77295.2,
+      "tp": 72610.4,
+      "rr": 2,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-23",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1788983347000,
+      "giaVao": 101.687,
+      "sl": 99.7021,
+      "tp": 104.664,
+      "rr": 1.5,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-24",
+      "coin": "NEARUSDT",
+      "side": "long",
+      "tsVao": 1789028980000,
+      "giaVao": 2.15854,
+      "sl": 2.1304,
+      "tp": 2.20074,
+      "rr": 1.5,
+      "diem": 81,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-25",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1789039384000,
+      "giaVao": 2518.93,
+      "sl": 2460.59,
+      "tp": 2635.61,
+      "rr": 2,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-26",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1789070869000,
+      "giaVao": 102.436,
+      "sl": 105.036,
+      "tp": 96.1954,
+      "rr": 2.4,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-27",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1789105231000,
+      "giaVao": 74931.9,
+      "sl": 74163.1,
+      "tp": 75892.9,
+      "rr": 1.25,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-28",
+      "coin": "LINKUSDT",
+      "side": "short",
+      "tsVao": 1789133015000,
+      "giaVao": 11.3948,
+      "sl": 11.5239,
+      "tp": 11.2013,
+      "rr": 1.5,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-29",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1789164941000,
+      "giaVao": 103.859,
+      "sl": 102.349,
+      "tp": 105.747,
+      "rr": 1.25,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-30",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1789214146000,
+      "giaVao": 103.606,
+      "sl": 104.753,
+      "tp": 101.311,
+      "rr": 2,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-31",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1789235216000,
+      "giaVao": 11.4384,
+      "sl": 11.1789,
+      "tp": 11.8276,
+      "rr": 1.5,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-32",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1789262015000,
+      "giaVao": 1.34648,
+      "sl": 1.31928,
+      "tp": 1.39546,
+      "rr": 1.8,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-33",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1789295082000,
+      "giaVao": 101.617,
+      "sl": 99.1306,
+      "tp": 106.091,
+      "rr": 1.8,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-34",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1789326879000,
+      "giaVao": 103.407,
+      "sl": 101.73,
+      "tp": 106.762,
+      "rr": 2,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-35",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1789366322000,
+      "giaVao": 104.982,
+      "sl": 107.803,
+      "tp": 100.75,
+      "rr": 1.5,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-36",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1789395960000,
+      "giaVao": 75630.2,
+      "sl": 74607.2,
+      "tp": 78085.4,
+      "rr": 2.4,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-37",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1789443214000,
+      "giaVao": 1.52512,
+      "sl": 1.50523,
+      "tp": 1.55495,
+      "rr": 1.5,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-38",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1789470160000,
+      "giaVao": 11.441,
+      "sl": 11.1329,
+      "tp": 12.0573,
+      "rr": 2,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-39",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1789495554000,
+      "giaVao": 1.5605,
+      "sl": 1.52705,
+      "tp": 1.62071,
+      "rr": 1.8,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-40",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1789528671000,
+      "giaVao": 1.36779,
+      "sl": 1.34048,
+      "tp": 1.43331,
+      "rr": 2.4,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-41",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1789565591000,
+      "giaVao": 76144.4,
+      "sl": 74095.8,
+      "tp": 81060.8,
+      "rr": 2.4,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-42",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1789599065000,
+      "giaVao": 102.78,
+      "sl": 105.203,
+      "tp": 96.9654,
+      "rr": 2.4,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-43",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1789639013000,
+      "giaVao": 671.709,
+      "sl": 661.738,
+      "tp": 689.656,
+      "rr": 1.8,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-44",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1789667859000,
+      "giaVao": 1.57765,
+      "sl": 1.55532,
+      "tp": 1.63122,
+      "rr": 2.4,
+      "diem": 86,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-45",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1789687238000,
+      "giaVao": 76796.1,
+      "sl": 75177.0,
+      "tp": 80681.9,
+      "rr": 2.4,
+      "diem": 81,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-46",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1789715400000,
+      "giaVao": 102.177,
+      "sl": 99.5063,
+      "tp": 106.984,
+      "rr": 1.8,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-47",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1789762502000,
+      "giaVao": 0.11153,
+      "sl": 0.109779,
+      "tp": 0.114156,
+      "rr": 1.5,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-48",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1789794715000,
+      "giaVao": 78885.1,
+      "sl": 77659.4,
+      "tp": 80417.2,
+      "rr": 1.25,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-49",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1789827577000,
+      "giaVao": 2564.39,
+      "sl": 2520.53,
+      "tp": 2669.65,
+      "rr": 2.4,
+      "diem": 85,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-50",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1789860032000,
+      "giaVao": 2573.09,
+      "sl": 2607.91,
+      "tp": 2529.57,
+      "rr": 1.25,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-51",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1789888093000,
+      "giaVao": 2603.16,
+      "sl": 2638.04,
+      "tp": 2540.37,
+      "rr": 1.8,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-52",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1789933919000,
+      "giaVao": 671.462,
+      "sl": 663.541,
+      "tp": 690.475,
+      "rr": 2.4,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-53",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1789965060000,
+      "giaVao": 2568.76,
+      "sl": 2597.99,
+      "tp": 2498.62,
+      "rr": 2.4,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-54",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1789986562000,
+      "giaVao": 11.9636,
+      "sl": 11.6443,
+      "tp": 12.4426,
+      "rr": 1.5,
+      "diem": 81,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-55",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1790019102000,
+      "giaVao": 1.53836,
+      "sl": 1.51026,
+      "tp": 1.59457,
+      "rr": 2,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-56",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1790062201000,
+      "giaVao": 684.588,
+      "sl": 696.743,
+      "tp": 669.393,
+      "rr": 1.25,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-57",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1790086837000,
+      "giaVao": 2558.35,
+      "sl": 2614.68,
+      "tp": 2445.67,
+      "rr": 2,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-58",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1790114830000,
+      "giaVao": 675.158,
+      "sl": 685.064,
+      "tp": 655.346,
+      "rr": 2,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-59",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1790160223000,
+      "giaVao": 698.297,
+      "sl": 684.776,
+      "tp": 718.579,
+      "rr": 1.5,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-60",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1790170530000,
+      "giaVao": 78388.3,
+      "sl": 79557.8,
+      "tp": 76633.9,
+      "rr": 1.5,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-61",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1790208472000,
+      "giaVao": 2564.28,
+      "sl": 2500.47,
+      "tp": 2644.04,
+      "rr": 1.25,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-62",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1790256713000,
+      "giaVao": 103.804,
+      "sl": 102.596,
+      "tp": 106.703,
+      "rr": 2.4,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-63",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1790276861000,
+      "giaVao": 11.7966,
+      "sl": 11.5615,
+      "tp": 12.1493,
+      "rr": 1.5,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-64",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1790316760000,
+      "giaVao": 77265.2,
+      "sl": 75156.5,
+      "tp": 79901.2,
+      "rr": 1.25,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-65",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1790340304000,
+      "giaVao": 1.38156,
+      "sl": 1.35773,
+      "tp": 1.43876,
+      "rr": 2.4,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-66",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1790371812000,
+      "giaVao": 2620.6,
+      "sl": 2678.3,
+      "tp": 2516.74,
+      "rr": 1.8,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-67",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1790395668000,
+      "giaVao": 104.482,
+      "sl": 101.947,
+      "tp": 109.045,
+      "rr": 1.8,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-68",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1790439861000,
+      "giaVao": 683.698,
+      "sl": 670.216,
+      "tp": 710.663,
+      "rr": 2,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-69",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1790471286000,
+      "giaVao": 688.582,
+      "sl": 670.593,
+      "tp": 720.963,
+      "rr": 1.8,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-70",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1790504578000,
+      "giaVao": 103.694,
+      "sl": 101.283,
+      "tp": 109.478,
+      "rr": 2.4,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-71",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1790542159000,
+      "giaVao": 102.964,
+      "sl": 104.773,
+      "tp": 99.3473,
+      "rr": 2,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-72",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1790580886000,
+      "giaVao": 103.946,
+      "sl": 102.004,
+      "tp": 108.607,
+      "rr": 2.4,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-73",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1790607804000,
+      "giaVao": 11.81,
+      "sl": 11.5526,
+      "tp": 12.1961,
+      "rr": 1.5,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-74",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1790638366000,
+      "giaVao": 2613.89,
+      "sl": 2554.88,
+      "tp": 2720.11,
+      "rr": 1.8,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-75",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1790675961000,
+      "giaVao": 1.57937,
+      "sl": 1.55745,
+      "tp": 1.61225,
+      "rr": 1.5,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-76",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1790702209000,
+      "giaVao": 106.345,
+      "sl": 104.734,
+      "tp": 110.212,
+      "rr": 2.4,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-77",
+      "coin": "XRPUSDT",
+      "side": "short",
+      "tsVao": 1790726106000,
+      "giaVao": 1.54116,
+      "sl": 1.55981,
+      "tp": 1.51318,
+      "rr": 1.5,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-78",
+      "coin": "XRPUSDT",
+      "side": "short",
+      "tsVao": 1790777613000,
+      "giaVao": 1.56664,
+      "sl": 1.59444,
+      "tp": 1.51104,
+      "rr": 2,
+      "diem": 75,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-79",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1790789964000,
+      "giaVao": 1.36638,
+      "sl": 1.35046,
+      "tp": 1.39025,
+      "rr": 1.5,
+      "diem": 85,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-80",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1790818009000,
+      "giaVao": 0.114733,
+      "sl": 0.113469,
+      "tp": 0.11701,
+      "rr": 1.8,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-81",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1790854199000,
+      "giaVao": 76594.6,
+      "sl": 77705.9,
+      "tp": 74594.3,
+      "rr": 1.8,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-82",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1790907203000,
+      "giaVao": 688.862,
+      "sl": 671.366,
+      "tp": 715.107,
+      "rr": 1.5,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-83",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1790939185000,
+      "giaVao": 105.874,
+      "sl": 104.73,
+      "tp": 108.161,
+      "rr": 2,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-84",
+      "coin": "NEARUSDT",
+      "side": "short",
+      "tsVao": 1790960861000,
+      "giaVao": 2.20247,
+      "sl": 2.24379,
+      "tp": 2.1281,
+      "rr": 1.8,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-85",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1790999649000,
+      "giaVao": 103.38,
+      "sl": 105.457,
+      "tp": 99.6403,
+      "rr": 1.8,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-86",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1791025244000,
+      "giaVao": 75751.9,
+      "sl": 76803.4,
+      "tp": 74174.7,
+      "rr": 1.5,
+      "diem": 85,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-87",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1791058615000,
+      "giaVao": 2527.57,
+      "sl": 2495.17,
+      "tp": 2576.15,
+      "rr": 1.5,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-88",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1791100059000,
+      "giaVao": 689.48,
+      "sl": 679.281,
+      "tp": 709.88,
+      "rr": 2,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-89",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1791113729000,
+      "giaVao": 2587.18,
+      "sl": 2540.4,
+      "tp": 2645.67,
+      "rr": 1.25,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-90",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1791154456000,
+      "giaVao": 681.944,
+      "sl": 692.912,
+      "tp": 668.234,
+      "rr": 1.25,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-91",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1791197472000,
+      "giaVao": 672.777,
+      "sl": 658.591,
+      "tp": 694.056,
+      "rr": 1.5,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-92",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1791212148000,
+      "giaVao": 75623.1,
+      "sl": 73698.0,
+      "tp": 79088.2,
+      "rr": 1.8,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-93",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1791248186000,
+      "giaVao": 76146.6,
+      "sl": 77941.7,
+      "tp": 72915.4,
+      "rr": 1.8,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-94",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1791295771000,
+      "giaVao": 2509.51,
+      "sl": 2561.95,
+      "tp": 2383.64,
+      "rr": 2.4,
+      "diem": 85,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-95",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1791315672000,
+      "giaVao": 2510.83,
+      "sl": 2447.07,
+      "tp": 2606.46,
+      "rr": 1.5,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-96",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1791335533000,
+      "giaVao": 0.109482,
+      "sl": 0.10743,
+      "tp": 0.112559,
+      "rr": 1.5,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-97",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1791375599000,
+      "giaVao": 2567.39,
+      "sl": 2499.1,
+      "tp": 2652.76,
+      "rr": 1.25,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-98",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1791422620000,
+      "giaVao": 76320.6,
+      "sl": 75271.3,
+      "tp": 78419.0,
+      "rr": 2,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-99",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1791455999000,
+      "giaVao": 660.807,
+      "sl": 642.358,
+      "tp": 688.479,
+      "rr": 1.5,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-100",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1791485603000,
+      "giaVao": 76468.2,
+      "sl": 74690.8,
+      "tp": 80023.1,
+      "rr": 2,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-101",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1791498338000,
+      "giaVao": 103.578,
+      "sl": 101.466,
+      "tp": 108.646,
+      "rr": 2.4,
+      "diem": 96,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-102",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1791535006000,
+      "giaVao": 1.51376,
+      "sl": 1.47305,
+      "tp": 1.61144,
+      "rr": 2.4,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-103",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1791580899000,
+      "giaVao": 102.815,
+      "sl": 104.227,
+      "tp": 100.274,
+      "rr": 1.8,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-104",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1791612997000,
+      "giaVao": 0.110263,
+      "sl": 0.107228,
+      "tp": 0.117546,
+      "rr": 2.4,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-105",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1791636017000,
+      "giaVao": 11.4181,
+      "sl": 11.1807,
+      "tp": 11.8454,
+      "rr": 1.8,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-106",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1791668616000,
+      "giaVao": 2461.65,
+      "sl": 2500.68,
+      "tp": 2403.12,
+      "rr": 1.5,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-107",
+      "coin": "XRPUSDT",
+      "side": "short",
+      "tsVao": 1791716520000,
+      "giaVao": 1.51795,
+      "sl": 1.53676,
+      "tp": 1.48974,
+      "rr": 1.5,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-108",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1791749920000,
+      "giaVao": 75578.4,
+      "sl": 76900.7,
+      "tp": 72933.7,
+      "rr": 2,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-109",
+      "coin": "AVAXUSDT",
+      "side": "long",
+      "tsVao": 1791777284000,
+      "giaVao": 17.3092,
+      "sl": 17.1182,
+      "tp": 17.7676,
+      "rr": 2.4,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-110",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1791805632000,
+      "giaVao": 1.53081,
+      "sl": 1.51641,
+      "tp": 1.55673,
+      "rr": 1.8,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-111",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1791825924000,
+      "giaVao": 75609.2,
+      "sl": 74009.0,
+      "tp": 79449.7,
+      "rr": 2.4,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-112",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1791865806000,
+      "giaVao": 73704.5,
+      "sl": 72100.6,
+      "tp": 76591.5,
+      "rr": 1.8,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-113",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1791911990000,
+      "giaVao": 2517.18,
+      "sl": 2569.36,
+      "tp": 2412.83,
+      "rr": 2,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-114",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1791924071000,
+      "giaVao": 100.575,
+      "sl": 98.9241,
+      "tp": 104.538,
+      "rr": 2.4,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-115",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1791954862000,
+      "giaVao": 0.106476,
+      "sl": 0.103934,
+      "tp": 0.112578,
+      "rr": 2.4,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-116",
+      "coin": "AVAXUSDT",
+      "side": "short",
+      "tsVao": 1792003915000,
+      "giaVao": 17.2129,
+      "sl": 17.3902,
+      "tp": 16.7873,
+      "rr": 2.4,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-117",
+      "coin": "LINKUSDT",
+      "side": "short",
+      "tsVao": 1792033111000,
+      "giaVao": 11.4433,
+      "sl": 11.6206,
+      "tp": 11.2217,
+      "rr": 1.25,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-118",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1792070731000,
+      "giaVao": 640.182,
+      "sl": 647.913,
+      "tp": 624.721,
+      "rr": 2,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-119",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1792094042000,
+      "giaVao": 75109.2,
+      "sl": 76150.5,
+      "tp": 73234.9,
+      "rr": 1.8,
+      "diem": 96,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-120",
+      "coin": "AVAXUSDT",
+      "side": "long",
+      "tsVao": 1792118939000,
+      "giaVao": 17.0694,
+      "sl": 16.8053,
+      "tp": 17.5446,
+      "rr": 1.8,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-121",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1792156324000,
+      "giaVao": 99.8053,
+      "sl": 97.8921,
+      "tp": 103.249,
+      "rr": 1.8,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-122",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1792202293000,
+      "giaVao": 0.108666,
+      "sl": 0.110033,
+      "tp": 0.105933,
+      "rr": 2,
+      "diem": 85,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-123",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1792228030000,
+      "giaVao": 74632.0,
+      "sl": 73465.8,
+      "tp": 76731.3,
+      "rr": 1.8,
+      "diem": 85,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-124",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1792249589000,
+      "giaVao": 97.3696,
+      "sl": 96.3694,
+      "tp": 98.6199,
+      "rr": 1.25,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-125",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1792274603000,
+      "giaVao": 72175.9,
+      "sl": 71209.4,
+      "tp": 74495.7,
+      "rr": 2.4,
+      "diem": 75,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-126",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1792321653000,
+      "giaVao": 72660.8,
+      "sl": 73464.4,
+      "tp": 71214.2,
+      "rr": 1.8,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-127",
+      "coin": "NEARUSDT",
+      "side": "long",
+      "tsVao": 1792352062000,
+      "giaVao": 2.0721,
+      "sl": 2.01476,
+      "tp": 2.14377,
+      "rr": 1.25,
+      "diem": 98,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-128",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1792395372000,
+      "giaVao": 0.108196,
+      "sl": 0.110856,
+      "tp": 0.103407,
+      "rr": 1.8,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-129",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1792416242000,
+      "giaVao": 2378.6,
+      "sl": 2351.34,
+      "tp": 2433.12,
+      "rr": 2,
+      "diem": 75,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-130",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1792455278000,
+      "giaVao": 2419.45,
+      "sl": 2370.71,
+      "tp": 2492.54,
+      "rr": 1.5,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-131",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1792469017000,
+      "giaVao": 98.7684,
+      "sl": 101.322,
+      "tp": 92.6396,
+      "rr": 2.4,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-132",
+      "coin": "XRPUSDT",
+      "side": "short",
+      "tsVao": 1792523852000,
+      "giaVao": 1.43464,
+      "sl": 1.44942,
+      "tp": 1.39915,
+      "rr": 2.4,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-133",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1792541814000,
+      "giaVao": 71006.2,
+      "sl": 69512.8,
+      "tp": 73694.3,
+      "rr": 1.8,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-134",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1792568621000,
+      "giaVao": 0.105853,
+      "sl": 0.10855,
+      "tp": 0.102482,
+      "rr": 1.25,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-135",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1792609387000,
+      "giaVao": 1.45274,
+      "sl": 1.42197,
+      "tp": 1.50813,
+      "rr": 1.8,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-136",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1792636773000,
+      "giaVao": 95.4391,
+      "sl": 94.1613,
+      "tp": 97.3557,
+      "rr": 1.5,
+      "diem": 98,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-137",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1792665564000,
+      "giaVao": 70845.2,
+      "sl": 72818.3,
+      "tp": 67293.5,
+      "rr": 1.8,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-138",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1792701492000,
+      "giaVao": 0.106003,
+      "sl": 0.107511,
+      "tp": 0.102385,
+      "rr": 2.4,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-139",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1792752039000,
+      "giaVao": 2342.41,
+      "sl": 2284.66,
+      "tp": 2414.6,
+      "rr": 1.25,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-140",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1792783231000,
+      "giaVao": 2391.17,
+      "sl": 2347.87,
+      "tp": 2477.79,
+      "rr": 2,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-141",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1792814267000,
+      "giaVao": 1.4314,
+      "sl": 1.40516,
+      "tp": 1.4642,
+      "rr": 1.25,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-142",
+      "coin": "SUIUSDT",
+      "side": "short",
+      "tsVao": 1792846736000,
+      "giaVao": 1.29433,
+      "sl": 1.30995,
+      "tp": 1.25684,
+      "rr": 2.4,
+      "diem": 96,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-143",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1792874901000,
+      "giaVao": 72080.7,
+      "sl": 72793.8,
+      "tp": 70654.6,
+      "rr": 2,
+      "diem": 96,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-144",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1792891382000,
+      "giaVao": 623.489,
+      "sl": 615.661,
+      "tp": 637.58,
+      "rr": 1.8,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-145",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1792948738000,
+      "giaVao": 627.757,
+      "sl": 613.884,
+      "tp": 645.099,
+      "rr": 1.25,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-146",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1792973719000,
+      "giaVao": 2315.08,
+      "sl": 2371.15,
+      "tp": 2180.5,
+      "rr": 2.4,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-147",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1792990189000,
+      "giaVao": 0.101762,
+      "sl": 0.103132,
+      "tp": 0.100051,
+      "rr": 1.25,
+      "diem": 75,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-148",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1793032418000,
+      "giaVao": 0.104147,
+      "sl": 0.106052,
+      "tp": 0.0995763,
+      "rr": 2.4,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-149",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1793074174000,
+      "giaVao": 2356.07,
+      "sl": 2302.23,
+      "tp": 2436.84,
+      "rr": 1.5,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-150",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1793107953000,
+      "giaVao": 1.42871,
+      "sl": 1.41043,
+      "tp": 1.47261,
+      "rr": 2.4,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-151",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1793139123000,
+      "giaVao": 2365.6,
+      "sl": 2416.39,
+      "tp": 2302.12,
+      "rr": 1.25,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-152",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1793163101000,
+      "giaVao": 92.9084,
+      "sl": 90.7798,
+      "tp": 95.5692,
+      "rr": 1.25,
+      "diem": 97,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-153",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1793185912000,
+      "giaVao": 2313.55,
+      "sl": 2335.85,
+      "tp": 2273.39,
+      "rr": 1.8,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-154",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1793217457000,
+      "giaVao": 92.9222,
+      "sl": 90.4794,
+      "tp": 95.9757,
+      "rr": 1.25,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-155",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1793272992000,
+      "giaVao": 1.37647,
+      "sl": 1.35208,
+      "tp": 1.42037,
+      "rr": 1.8,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-156",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1793283016000,
+      "giaVao": 0.102161,
+      "sl": 0.104665,
+      "tp": 0.0976547,
+      "rr": 1.8,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-157",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1793335530000,
+      "giaVao": 68133.0,
+      "sl": 68819.6,
+      "tp": 66485.3,
+      "rr": 2.4,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-158",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1793345891000,
+      "giaVao": 94.4231,
+      "sl": 93.3266,
+      "tp": 96.6162,
+      "rr": 2,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-159",
+      "coin": "LINKUSDT",
+      "side": "short",
+      "tsVao": 1793384749000,
+      "giaVao": 10.5881,
+      "sl": 10.7807,
+      "tp": 10.3474,
+      "rr": 1.25,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-160",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1793414307000,
+      "giaVao": 1.3983,
+      "sl": 1.37786,
+      "tp": 1.42895,
+      "rr": 1.5,
+      "diem": 96,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-161",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1793463548000,
+      "giaVao": 67774.5,
+      "sl": 68863.3,
+      "tp": 66413.5,
+      "rr": 1.25,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-162",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1793485074000,
+      "giaVao": 69436.9,
+      "sl": 70831.3,
+      "tp": 66090.4,
+      "rr": 2.4,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-163",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1793519402000,
+      "giaVao": 91.9939,
+      "sl": 90.2376,
+      "tp": 94.6284,
+      "rr": 1.5,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-164",
+      "coin": "XRPUSDT",
+      "side": "short",
+      "tsVao": 1793556971000,
+      "giaVao": 1.39407,
+      "sl": 1.43262,
+      "tp": 1.33624,
+      "rr": 1.5,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-165",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1793589886000,
+      "giaVao": 2307.21,
+      "sl": 2337.33,
+      "tp": 2262.02,
+      "rr": 1.5,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-166",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1793619331000,
+      "giaVao": 2252.04,
+      "sl": 2293.67,
+      "tp": 2199.99,
+      "rr": 1.25,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-167",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1793659555000,
+      "giaVao": 2311.98,
+      "sl": 2335.64,
+      "tp": 2276.48,
+      "rr": 1.5,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-168",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1793683124000,
+      "giaVao": 0.0993909,
+      "sl": 0.0975789,
+      "tp": 0.10374,
+      "rr": 2.4,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-169",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1793717140000,
+      "giaVao": 92.0589,
+      "sl": 89.6267,
+      "tp": 97.8962,
+      "rr": 2.4,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-170",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1793735088000,
+      "giaVao": 2266.33,
+      "sl": 2204.76,
+      "tp": 2414.11,
+      "rr": 2.4,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-171",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1793787437000,
+      "giaVao": 2297.34,
+      "sl": 2254.48,
+      "tp": 2350.92,
+      "rr": 1.25,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-172",
+      "coin": "SUIUSDT",
+      "side": "short",
+      "tsVao": 1793816226000,
+      "giaVao": 1.21813,
+      "sl": 1.24818,
+      "tp": 1.18057,
+      "rr": 1.25,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-173",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1793839960000,
+      "giaVao": 597.793,
+      "sl": 591.952,
+      "tp": 611.809,
+      "rr": 2.4,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-174",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1793868154000,
+      "giaVao": 2303.78,
+      "sl": 2348.67,
+      "tp": 2214.01,
+      "rr": 2,
+      "diem": 95,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-175",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1793898483000,
+      "giaVao": 66855.6,
+      "sl": 68019.4,
+      "tp": 65400.8,
+      "rr": 1.25,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-176",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1793929368000,
+      "giaVao": 592.687,
+      "sl": 583.554,
+      "tp": 614.608,
+      "rr": 2.4,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-177",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1793963069000,
+      "giaVao": 2244.82,
+      "sl": 2184.14,
+      "tp": 2335.85,
+      "rr": 1.5,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-178",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1794017678000,
+      "giaVao": 2290.9,
+      "sl": 2227.59,
+      "tp": 2442.84,
+      "rr": 2.4,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-179",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1794044661000,
+      "giaVao": 592.002,
+      "sl": 577.497,
+      "tp": 610.134,
+      "rr": 1.25,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-180",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1794077619000,
+      "giaVao": 10.144,
+      "sl": 9.99273,
+      "tp": 10.371,
+      "rr": 1.5,
+      "diem": 78,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-181",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1794112445000,
+      "giaVao": 10.1506,
+      "sl": 10.0491,
+      "tp": 10.3027,
+      "rr": 1.5,
+      "diem": 87,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-182",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1794143756000,
+      "giaVao": 68402.7,
+      "sl": 69088.9,
+      "tp": 67167.7,
+      "rr": 1.8,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-183",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1794169906000,
+      "giaVao": 585.659,
+      "sl": 593.439,
+      "tp": 570.1,
+      "rr": 2,
+      "diem": 81,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-184",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1794198628000,
+      "giaVao": 68780.3,
+      "sl": 67902.9,
+      "tp": 70359.7,
+      "rr": 1.8,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-185",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1794219745000,
+      "giaVao": 1.22374,
+      "sl": 1.20621,
+      "tp": 1.25529,
+      "rr": 1.8,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-186",
+      "coin": "SOLUSDT",
+      "side": "long",
+      "tsVao": 1794272076000,
+      "giaVao": 92.8469,
+      "sl": 90.7481,
+      "tp": 97.884,
+      "rr": 2.4,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-187",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1794305655000,
+      "giaVao": 0.0994229,
+      "sl": 0.100769,
+      "tp": 0.0977408,
+      "rr": 1.25,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-188",
+      "coin": "NEARUSDT",
+      "side": "long",
+      "tsVao": 1794315893000,
+      "giaVao": 1.97874,
+      "sl": 1.95365,
+      "tp": 2.01638,
+      "rr": 1.5,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-189",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1794374210000,
+      "giaVao": 68318.8,
+      "sl": 67057.4,
+      "tp": 70841.8,
+      "rr": 2,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-190",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1794388361000,
+      "giaVao": 2242.47,
+      "sl": 2210.45,
+      "tp": 2290.49,
+      "rr": 1.5,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-191",
+      "coin": "SUIUSDT",
+      "side": "short",
+      "tsVao": 1794412911000,
+      "giaVao": 1.22032,
+      "sl": 1.24205,
+      "tp": 1.17686,
+      "rr": 2,
+      "diem": 88,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-192",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1794462084000,
+      "giaVao": 1.33321,
+      "sl": 1.30791,
+      "tp": 1.37876,
+      "rr": 1.8,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-193",
+      "coin": "NEARUSDT",
+      "side": "short",
+      "tsVao": 1794496109000,
+      "giaVao": 1.91266,
+      "sl": 1.932,
+      "tp": 1.86625,
+      "rr": 2.4,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-194",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1794513693000,
+      "giaVao": 2192.95,
+      "sl": 2236.78,
+      "tp": 2087.75,
+      "rr": 2.4,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-195",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1794568223000,
+      "giaVao": 68347.1,
+      "sl": 70236.8,
+      "tp": 65512.4,
+      "rr": 1.5,
+      "diem": 86,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-196",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1794596341000,
+      "giaVao": 0.0969124,
+      "sl": 0.0947818,
+      "tp": 0.0995757,
+      "rr": 1.25,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-197",
+      "coin": "AVAXUSDT",
+      "side": "long",
+      "tsVao": 1794631770000,
+      "giaVao": 15.8611,
+      "sl": 15.6906,
+      "tp": 16.2022,
+      "rr": 2,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-198",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1794644745000,
+      "giaVao": 67739.4,
+      "sl": 68709.3,
+      "tp": 66284.5,
+      "rr": 1.5,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-199",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1794679883000,
+      "giaVao": 91.336,
+      "sl": 93.8521,
+      "tp": 86.3039,
+      "rr": 2,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-200",
+      "coin": "XRPUSDT",
+      "side": "long",
+      "tsVao": 1794713751000,
+      "giaVao": 1.34604,
+      "sl": 1.31659,
+      "tp": 1.39022,
+      "rr": 1.5,
+      "diem": 75,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-201",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1794755450000,
+      "giaVao": 2227.32,
+      "sl": 2178.92,
+      "tp": 2343.49,
+      "rr": 2.4,
+      "diem": 89,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-202",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1794792359000,
+      "giaVao": 68682.4,
+      "sl": 70071.2,
+      "tp": 65904.6,
+      "rr": 2,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-203",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1794802462000,
+      "giaVao": 590.659,
+      "sl": 580.398,
+      "tp": 603.486,
+      "rr": 1.25,
+      "diem": 77,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-204",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1794842367000,
+      "giaVao": 67020.6,
+      "sl": 68564.0,
+      "tp": 64242.3,
+      "rr": 1.8,
+      "diem": 70,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-205",
+      "coin": "LINKUSDT",
+      "side": "short",
+      "tsVao": 1794887911000,
+      "giaVao": 10.3404,
+      "sl": 10.5915,
+      "tp": 9.73779,
+      "rr": 2.4,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-206",
+      "coin": "NEARUSDT",
+      "side": "short",
+      "tsVao": 1794910819000,
+      "giaVao": 1.9826,
+      "sl": 2.03784,
+      "tp": 1.88316,
+      "rr": 1.8,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-207",
+      "coin": "BTCUSDT",
+      "side": "short",
+      "tsVao": 1794943116000,
+      "giaVao": 67174.5,
+      "sl": 68606.7,
+      "tp": 64310.1,
+      "rr": 2,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-208",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1794981597000,
+      "giaVao": 92.0884,
+      "sl": 93.7926,
+      "tp": 89.9581,
+      "rr": 1.25,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-209",
+      "coin": "SUIUSDT",
+      "side": "short",
+      "tsVao": 1795006143000,
+      "giaVao": 1.19754,
+      "sl": 1.22866,
+      "tp": 1.15085,
+      "rr": 1.5,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-210",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1795047200000,
+      "giaVao": 0.100541,
+      "sl": 0.0983232,
+      "tp": 0.104976,
+      "rr": 2,
+      "diem": 74,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-211",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1795080816000,
+      "giaVao": 0.099396,
+      "sl": 0.101034,
+      "tp": 0.0973485,
+      "rr": 1.25,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-212",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1795106608000,
+      "giaVao": 612.879,
+      "sl": 627.996,
+      "tp": 582.644,
+      "rr": 2,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-213",
+      "coin": "SOLUSDT",
+      "side": "short",
+      "tsVao": 1795146073000,
+      "giaVao": 92.6204,
+      "sl": 93.7447,
+      "tp": 91.2149,
+      "rr": 1.25,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-214",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1795166341000,
+      "giaVao": 2284.48,
+      "sl": 2333.81,
+      "tp": 2185.82,
+      "rr": 2,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-215",
+      "coin": "XRPUSDT",
+      "side": "short",
+      "tsVao": 1795206145000,
+      "giaVao": 1.39279,
+      "sl": 1.42899,
+      "tp": 1.34753,
+      "rr": 1.25,
+      "diem": 80,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-216",
+      "coin": "AVAXUSDT",
+      "side": "long",
+      "tsVao": 1795230891000,
+      "giaVao": 16.1304,
+      "sl": 15.8157,
+      "tp": 16.6969,
+      "rr": 1.8,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-217",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1795281165000,
+      "giaVao": 0.101352,
+      "sl": 0.0990945,
+      "tp": 0.10677,
+      "rr": 2.4,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-218",
+      "coin": "DOGEUSDT",
+      "side": "long",
+      "tsVao": 1795291816000,
+      "giaVao": 0.0996758,
+      "sl": 0.0970721,
+      "tp": 0.103581,
+      "rr": 1.5,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-219",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1795342728000,
+      "giaVao": 596.514,
+      "sl": 604.531,
+      "tp": 582.082,
+      "rr": 1.8,
+      "diem": 98,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.8,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-220",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1795365950000,
+      "giaVao": 617.969,
+      "sl": 624.726,
+      "tp": 601.752,
+      "rr": 2.4,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-221",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1795394301000,
+      "giaVao": 605.809,
+      "sl": 618.474,
+      "tp": 586.812,
+      "rr": 1.5,
+      "diem": 84,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.5,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-222",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1795419994000,
+      "giaVao": 605.668,
+      "sl": 599.155,
+      "tp": 618.694,
+      "rr": 2,
+      "diem": 76,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-223",
+      "coin": "LINKUSDT",
+      "side": "long",
+      "tsVao": 1795474463000,
+      "giaVao": 10.4387,
+      "sl": 10.2192,
+      "tp": 10.8778,
+      "rr": 2,
+      "diem": 83,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-224",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1795501047000,
+      "giaVao": 2268.3,
+      "sl": 2206.09,
+      "tp": 2417.62,
+      "rr": 2.4,
+      "diem": 93,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-225",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1795522638000,
+      "giaVao": 617.489,
+      "sl": 633.538,
+      "tp": 585.389,
+      "rr": 2,
+      "diem": 90,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-226",
+      "coin": "LINKUSDT",
+      "side": "short",
+      "tsVao": 1795565998000,
+      "giaVao": 10.3511,
+      "sl": 10.4519,
+      "tp": 10.225,
+      "rr": 1.25,
+      "diem": 86,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-227",
+      "coin": "LINKUSDT",
+      "side": "short",
+      "tsVao": 1795581038000,
+      "giaVao": 10.4469,
+      "sl": 10.7028,
+      "tp": 10.063,
+      "rr": 1.5,
+      "diem": 96,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-228",
+      "coin": "ETHUSDT",
+      "side": "long",
+      "tsVao": 1795627945000,
+      "giaVao": 2281.48,
+      "sl": 2249.69,
+      "tp": 2329.16,
+      "rr": 1.5,
+      "diem": 81,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-229",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1795648686000,
+      "giaVao": 2299.45,
+      "sl": 2358.13,
+      "tp": 2182.11,
+      "rr": 2,
+      "diem": 82,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-230",
+      "coin": "SUIUSDT",
+      "side": "long",
+      "tsVao": 1795685737000,
+      "giaVao": 1.26645,
+      "sl": 1.25077,
+      "tp": 1.28604,
+      "rr": 1.25,
+      "diem": 92,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-231",
+      "coin": "AVAXUSDT",
+      "side": "long",
+      "tsVao": 1795735133000,
+      "giaVao": 16.499,
+      "sl": 16.1232,
+      "tp": 17.1755,
+      "rr": 1.8,
+      "diem": 79,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-232",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1795752863000,
+      "giaVao": 68715.8,
+      "sl": 67522.1,
+      "tp": 70207.9,
+      "rr": 1.25,
+      "diem": 73,
+      "loai": "breakout",
+      "ketQua": {
+        "r": -1,
+        "trangThai": "sl"
+      }
+    },
+    {
+      "id": "demo-233",
+      "coin": "BNBUSDT",
+      "side": "long",
+      "tsVao": 1795798006000,
+      "giaVao": 605.32,
+      "sl": 593.436,
+      "tp": 620.176,
+      "rr": 1.25,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 1.25,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-234",
+      "coin": "ETHUSDT",
+      "side": "short",
+      "tsVao": 1795814464000,
+      "giaVao": 2280.8,
+      "sl": 2314.32,
+      "tp": 2200.34,
+      "rr": 2.4,
+      "diem": 71,
+      "loai": "breakout",
+      "ketQua": {
+        "r": 2.4,
+        "trangThai": "tp"
+      }
+    },
+    {
+      "id": "demo-235",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1795857738000,
+      "giaVao": 69666.7,
+      "sl": 68834.4,
+      "tp": 71331.4,
+      "rr": 2,
+      "diem": 86,
+      "loai": "breakout",
+      "ketQua": {
+        "r": null,
+        "trangThai": "open"
+      }
+    },
+    {
+      "id": "demo-236",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1795888773000,
+      "giaVao": 71569.3,
+      "sl": 70638.4,
+      "tp": 73803.7,
+      "rr": 2.4,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": null,
+        "trangThai": "open"
+      }
+    },
+    {
+      "id": "demo-237",
+      "coin": "DOGEUSDT",
+      "side": "short",
+      "tsVao": 1795916879000,
+      "giaVao": 0.100317,
+      "sl": 0.101656,
+      "tp": 0.0983075,
+      "rr": 1.5,
+      "diem": 94,
+      "loai": "breakout",
+      "ketQua": {
+        "r": null,
+        "trangThai": "open"
+      }
+    },
+    {
+      "id": "demo-238",
+      "coin": "BNBUSDT",
+      "side": "short",
+      "tsVao": 1795940483000,
+      "giaVao": 612.134,
+      "sl": 623.17,
+      "tp": 590.061,
+      "rr": 2,
+      "diem": 91,
+      "loai": "breakout",
+      "ketQua": {
+        "r": null,
+        "trangThai": "open"
+      }
+    },
+    {
+      "id": "demo-239",
+      "coin": "BTCUSDT",
+      "side": "long",
+      "tsVao": 1795984102000,
+      "giaVao": 69152.9,
+      "sl": 68284.8,
+      "tp": 70889.0,
+      "rr": 2,
+      "diem": 72,
+      "loai": "breakout",
+      "ketQua": {
+        "r": null,
+        "trangThai": "open"
+      }
+    }
+  ]
+}

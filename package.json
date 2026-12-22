@@ -1,0 +1,1 @@
+{"name":"trade-2026-performance-report","private":true,"scripts":{"dev":"next dev","build":"next build","typecheck":"node --check config.js"},"type":"module","dependencies":{"next":"15.5.12","react":"19.2.4","react-dom":"19.2.4","lucide-react":"0.545.0","chart.js":"4.5.1"}}
